@@ -14,7 +14,7 @@ In this paper, we propose a hybrid framework that decouples detection from damag
 ## LVLMs for evaluation
 - Open-source LVLMs:
 1. [Qwen3-VL 8B](https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct)
-2. [InternVL-3.5-8B](https://huggingface.co/OpenGVLab/InternVL3_5-8B))
+2. [InternVL-3.5-8B](https://huggingface.co/OpenGVLab/InternVL3_5-8B)
 - Proprietary LVLMs:
 3. GPT-5.1 (*gpt-5.1-2025-11-13*)
 4. Gemini 3 Pro (*gemini-3-pro-preview*)
